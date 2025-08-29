@@ -6,6 +6,11 @@
  */
 
 import React from 'react';
+import ReactMoE from 'react-native-moengage';
+import ReactMoEngageCards from "react-native-moengage-cards";
+
+import { MoEInitConfig, MoEPushConfig, MoEngageLogConfig, MoEngageLogLevel } from "react-native-moengage";
+
 import type {PropsWithChildren} from 'react';
 import {
   SafeAreaView,
@@ -57,6 +62,10 @@ function Section({children, title}: SectionProps): React.JSX.Element {
 
 function App(): React.JSX.Element {
   const isDarkMode = useColorScheme() === 'dark';
+
+  ReactMoE.initialize(""); // Add App ID
+  ReactMoEngageCards.initialize("");
+  ReactMoE.identifyUser(""); //setUniqueID
 
   const backgroundStyle = {
     backgroundColor: isDarkMode ? Colors.darker : Colors.lighter,

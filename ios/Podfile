@@ -38,3 +38,7 @@ target 'RNDemoMoE' do
     )
   end
 end
+
+target "NotificationService" do
+  pod 'MoEngage-iOS-SDK/RichNotification'
+end

@@ -11,7 +11,9 @@
   },
   "dependencies": {
     "react": "18.3.1",
-    "react-native": "0.76.7"
+    "react-native": "0.76.9",
+    "react-native-moengage": "12.1.0",
+    "react-native-moengage-cards": "6.0.3"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
